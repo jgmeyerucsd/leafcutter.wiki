@@ -8,7 +8,7 @@ edited by Jesse G. Meyer (jgmeyerucsd) from Anil Chalisey's parseR wiki
 -   [Installing R and RStudio](#installing-r-and-rstudio)
 -   [Installing key R packages](#installing-key-r-packages)
 -   [Installing LeafCutter](#installing-leafcutter)
--   [Convert .BAM to .junc](#Convert-.bam-to-.junc)
+-   [Convert .BAM to .junc](#convert-bam-to-junc)
 -   [Differential intron excision analysis](#Differential-intron-excision-analysis)
 -   [Visualize results with leafviz](#Visualize-results-with-leafviz)
 -   [Host Results with rsconnect and shinyapps.io](#Host-Results-with-rsconnect-and-shinyappsio)
