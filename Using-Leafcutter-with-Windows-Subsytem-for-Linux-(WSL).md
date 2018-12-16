@@ -5,11 +5,13 @@ edited by Jesse G. Meyer (jgmeyerucsd) from Anil Chalisey's parseR wiki
 -   [Installing the Linux subsystem for Windows](#installing-the-linux-subsystem-for-windows)
 -   [Build environment](#build-environment)
 -   [Installing Anaconda](#installing-anaconda)
--   [Installing RNA STAR](#installing-rna-star)
 -   [Installing R and RStudio](#installing-r-and-rstudio)
 -   [Installing key R packages](#installing-key-r-packages)
 -   [Installing LeafCutter](#installing-leafcutter)
--   [Setting paths](#setting-paths)
+-   [Convert .BAM to .junc](#Convert-.bam-to-.junc)
+-   [Differential intron excision analysis](#Differential-intron-excision-analysis)
+-   [Visualize results with leafviz](#Visualize-results-with-leafviz)
+-   [Host Results with rsconnect and shinyapps.io](#Host-Results-with-rsconnect-and-shinyapps.io)
 -   [Using X-windows](#using-x-windows)
 
 With the introduction of the windows subsystem for linux (WSL) in Windows 10, the Windows OS is now a viable option for bioinformatic analysis, with no need for virtual managers, Docker or Cygwin. It's early days, but I have found it possible to switch entirely from a Linux computer to a Windows 10 computer for my bioinformatics analyses.
@@ -304,7 +306,7 @@ cd ~/leafcutter/leafviz/
 
 
 
-Setup rsconnect and shinyapps.io account to host your shiny app result on 
+Host Results with rsconnect and shinyapps.io
 ========================================
 
 Go to shinyapps.io to setup your account.
