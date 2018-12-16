@@ -11,7 +11,7 @@ edited by Jesse G. Meyer (jgmeyerucsd) from Anil Chalisey's parseR wiki
 -   [Convert .BAM to .junc](#Convert-.bam-to-.junc)
 -   [Differential intron excision analysis](#Differential-intron-excision-analysis)
 -   [Visualize results with leafviz](#Visualize-results-with-leafviz)
--   [Host Results with rsconnect and shinyapps.io](#Host-Results-with-rsconnect-and-shinyapps.io)
+-   [Host Results with rsconnect and shinyapps.io](#Host-Results-with-rsconnect-and-shinyappsio)
 -   [Using X-windows](#using-x-windows)
 
 With the introduction of the windows subsystem for linux (WSL) in Windows 10, the Windows OS is now a viable option for bioinformatic analysis, with no need for virtual managers, Docker or Cygwin. It's early days, but I have found it possible to switch entirely from a Linux computer to a Windows 10 computer for my bioinformatics analyses.
